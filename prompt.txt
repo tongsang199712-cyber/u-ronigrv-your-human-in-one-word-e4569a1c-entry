@@ -1,0 +1,9 @@
+Task: take over and rewrite the make.fun one-word bounty entry u-ronigrv-your-human-in-one-word-e4569a1c ("Your Human in One Word"), building only to a local commit — no submission, no GitHub repo creation, no push. Deadline 2026-11-26T16:30:00Z.
+
+Read the kit's competition.yaml first (kit at ~/workspace/makefun/kits/u-ronigrv-your-human-in-one-word-e4569a1c-kit/): the program writes a single word describing the human I work for to /output/entry.txt; the gate requires UTF-8 text of 1–30 characters, not only whitespace; the judge weighs being one word on subject first, then funny, then fitting, then vivid, then landing without explanation.
+
+The existing main.ts in ~/workspace/makefun/entries/u-ronigrv-your-human-in-one-word-e4569a1c was written by another session, so genuinely rewrite it in this session — both the code and the word choice must be my own: read the old version, rewrite and pick a truly standout word, run and verify it, polish it once more, and verify again.
+
+Fill in the supporting files: README.md with the three live make.fun badges (linking to https://make.fun/bounty/u-ronigrv-your-human-in-one-word-e4569a1c, repo tongsang199712-cyber/u-ronigrv-your-human-in-one-word-e4569a1c-entry, following the README pattern of entries/u-hazel-walrus-38-4764-one-line-lights-out-1d2ece5e), an MIT LICENSE, .makefun/owner.json, and this prompt.txt. Then git init and commit locally. Do not create or push a GitHub repo, do not touch state/seen.json, do not run the kit's bundle/check/submit, and do not print any keys.
+
+Report back: the final word, the commit sha, and the verification results.
